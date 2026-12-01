@@ -33,6 +33,7 @@
 
 <h2>Information Circle processes</h2>
 <ul>
+  <li><strong>Optional Oura connection.</strong> If you connect your Oura account, Circle retrieves up to 30 days of sleep and Readiness scores, main sleep duration, sleeping heart rate, and sleeping HRV from Oura. Circle uses these measurements only to display them on the Oura page and holds them in memory for that purpose. The Circle server stores encrypted connection tokens. Choose Disconnect Oura in Circle to stop new reads and remove the stored tokens, or revoke access in your Oura account. For help accessing data or requesting deletion, contact Circle Support.</li>
   <li><strong>Apple Health data.</strong> With your permission, Circle reads information such as heart rate, beat-to-beat samples, ECG, heart-rate variability, activity, and sleep to create on-device trends. Health data is not continuously backed up to Circle's server. If you enable Agent health access, the Agent can request a bounded period of original samples or an individual ECG/heartbeat recording while you chat. The phone returns timestamps, sources, units, and coverage information over HTTPS; Circle holds these records in server memory only for that answer and may send needed records or calculations to OpenAI/Codex.</li>
   <li><strong>Medication, notification, and sleep information.</strong> Medication names, dosages, reminder times and choices, dose records, and sleep diary entries are stored on your iPhone. Structured medication and notification records are not sent to the Agent. With Agent health access enabled, relevant sleep diary entries and local health analysis may be requested as references. Circle schedules medication reminders through iOS. Dose history is automatically limited to the most recent 90 days.</li>
   <li><strong>Health notes and voice recordings.</strong> Typed notes and completed speech transcripts are stored locally. If you connect a Circle account, those text notes and transcripts are synchronized to the server. Original recordings stay on the iPhone where they were created and are never uploaded. Transcription runs on the device when supported; when on-device recognition is unavailable, Circle does not send the recording elsewhere and transcription is unavailable.</li>
@@ -70,6 +71,7 @@
 
 <h2 lang="zh-CN">Circle 处理哪些信息</h2>
 <ul lang="zh-CN">
+  <li><strong>可选的 Oura 连接：</strong>连接 Oura 账号后，Circle 会从 Oura 读取最多 30 天的睡眠评分、Readiness、主睡眠时长、夜间心率和 HRV。这些数据仅用于在 Circle 的 Oura 页面展示，展示时在内存中处理。Circle 服务器加密保管连接凭证。你可以在 Circle 中选择「断开 Oura」，停止新的读取并移除凭证，也可以到 Oura 账号设置中撤销授权。如需访问数据或申请删除，请联系 Circle 支持。</li>
   <li><strong>Apple 健康数据：</strong>经你授权后，Circle 会读取心率、逐次心搏、心电图、心率变异性、活动和睡眠等数据，并在设备本地生成趋势。Circle 不会持续把全部健康数据备份到服务器。开启 Agent 健康读取后，AI 可在聊天期间请求指定时段的原始样本或某次心搏、心电图记录；手机通过 HTTPS 回传日期、来源、单位和覆盖情况。原始数据只在 Circle 服务器内存中保留到本轮问答结束，所需记录或计算结果会交给 OpenAI/Codex 处理。</li>
   <li><strong>用药、通知与睡眠信息：</strong>药物名称、剂量、提醒时间、提醒选择、服药记录和睡眠日记保存在 iPhone 上。用药与通知结构化记录不提供给 Agent。允许 Agent 健康读取后，相关睡眠日记和本地健康分析可按需作为参考回传。Circle 通过 iOS 安排用药提醒；服药历史自动只保留最近 90 天。</li>
   <li><strong>健康随记和录音：</strong>文字随记和完成后的语音转写先保存在本机；连接 Circle 账号后，这些文字内容会同步到服务器。原始录音只留在创建它的 iPhone 上，绝不会上传。转写只在设备支持本机语音识别时进行；不支持时，Circle 不会把录音改送到云端，转写功能会不可用。</li>
